@@ -1,0 +1,24 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#87cdf2"/><stop offset=".63" stop-color="#e7f5f5"/></linearGradient>
+<linearGradient id="h" x2=".24" y2="1"><stop stop-color="#c0de75"/><stop offset="1" stop-color="#83b94a"/></linearGradient>
+<linearGradient id="b" x2=".18" y2="1"><stop stop-color="#97cf69"/><stop offset="1" stop-color="#458f50"/></linearGradient>
+<path id="c" fill="#fffefa" d="M0 28q1-14 19-12Q28-6 52 2q13 5 14 18 20-6 25 9Z"/>
+<g id="d"><path fill="#fffbe6" d="M0 -3q-7 -13 -9 -4t6 8q-12 -1 -7 6t10 -4q2 13 8 7t-5 -9q12 3 11 -4t-11 1q8 -11 1 -11t-4 10"/><circle fill="#ffc02a" r="4"/></g>
+<path id="pine" fill="#498865" d="M0 0L-17 47H-9L-24 77H24L9 47H17Z"/>
+<filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<g opacity=".84"><use href="#c" transform="translate(-64 80) scale(2.65)"/><use href="#c" transform="translate(530 67) scale(.9)"/><use href="#c" transform="translate(651 125) scale(2.7)"/><use href="#c" transform="translate(224 163) scale(.8)"/></g>
+<path fill="#9dc2cc" d="M0 330L119 219Q147 188 170 218L239 289L321 244L470 325L664 217L800 350V500H0"/>
+<path fill="#fffef1" d="M94 242L119 219Q147 188 170 218L213 262L161 234L160 250L138 229Z"/>
+<path fill="#80b9a2" d="M0 300 Q105 281 281 347T800 254V570H0"/>
+<path fill="url(#b)" d="M0 295 Q230 310 480 381T800 382V600H0"/>
+<use href="#pine" transform="translate(726 257) scale(1.38)"/><use href="#pine" transform="translate(674 298) scale(.93)"/>
+<path fill="url(#h)" d="M0 482Q335 396 543 364T800 319V600H0Z"/>
+<path fill="#68ab59" d="M0 570 Q129 454 418 518 T800 461 V600H0Z"/>
+<path fill="#489368" d="M0 600V517Q130 497 376 581T800 514V600"/>
+<g stroke="#548e41" stroke-width="4" stroke-linecap="round"><path d="M614 475l-5 -14m14 10 6-12M205 537l-5-11m14 9 7-12M115 425l-9 -9m19 8 4-12M735 422l-8-13m17 10 6-9"/></g>
+<use href="#d" transform="translate(722 460) rotate(24) scale(1.4)"/><use href="#d" transform="translate(675 480) rotate(42) scale(.7)"/><use href="#d" transform="translate(89 503) rotate(-26)"/><use href="#d" transform="translate(146 486) scale(.73)"/><use href="#d" transform="translate(785 386) scale(.55)"/><use href="#d" transform="translate(264 457) scale(.51)"/>
+<rect width="800" height="600" opacity=".105" filter="url(#noise)" style="mix-blend-mode:multiply"/>
+</svg>

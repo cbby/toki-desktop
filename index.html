@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toki 桌宠 · 住在桌面，还能串门</title>
+<meta name="description" content="领一只住在 Mac 或 Windows 上的桌宠。摸摸头、陪你敲键盘，去朋友桌上送纸条，或迎面扔一块奶油派。28 个角色，随时换班。">
+<meta name="theme-color" content="#fcf9ef"><link rel="icon" href="mark.svg">
+<meta property="og:title" content="Toki 桌宠 · 住在桌面，还能串门"><meta property="og:description" content="有空摸摸头，没空让它自己玩。还有 28 个角色可以轮流上班。"><meta property="og:image" content="https://cbby.github.io/toki-desktop/share.jpg">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="apple" viewBox="0 0 24 24"><path d="M15 4.35C16.22 2.89 16.27 1.49 16.24.7c-1.34.1-2.91.94-3.72 1.94-.88 1.02-1.51 2.45-1.3 3.79 1.44.12 2.8-.68 3.78-2.08ZM20.7 17.2c-.57 1.5-.98 2.19-1.7 3.23-1 1.45-2.04 2.9-3.64 2.92-1.41.03-1.83-.88-3.87-.87-2.04.01-2.52.89-3.92.87-1.58-.03-2.73-1.63-3.74-3.08C1.02 16.22.73 11.46 2.46 8.9c1.21-1.82 3.16-2.87 5.02-2.87 1.92 0 3.13.93 4.72.93 1.56 0 2.49-.93 4.7-.93 1.66 0 3.47.9 4.73 2.59-4.23 2.32-3.55 7.18-.93 8.58Z"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path d="m1 4 9-1.3v8.5H1zm10.4-1.5L23 1v10.2H11.4zM1 12.6h9V21l-9-1.3zm10.4 0H23V23l-11.6-1.7z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/></symbol>
+</defs></svg>
+<header class="wrap"><a class="logo" href="./"><img alt="" src="mark.svg" width="44" height="44">Toki</a>
+<nav><a href="#cast">选角色</a><a href="#play">和朋友玩</a><a href="#daily">日常工具</a><a href="#faq">常见问题</a></nav>
+<a href="#play" class="goPlay">和朋友玩</a><a href="#get" class="mini"><svg><use href="#download"/></svg>下载 Toki</a></header>
+<main>
+<section class="wrap hero">
+<div class="lead">
+<div class="eyebrow"><i></i>Toki 桌面宠物<span>·</span>v0.9 体验版</div>
+<h1>住在桌面，<br>还能<em>串门<svg viewBox="0 0 215 24" preserveAspectRatio="none"><path d="M6 18 Q105 -2 208 12 Q120 9 61 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></em>。</h1>
+<p>你敲键盘，它也跟着敲。想逗朋友笑一下？<br class="pc">派它去对方桌上，扔个奶油派。</p>
+<div class="downloads"><a href="https://github.com/cbby/toki-desktop/releases/download/b140/Toki-140-macOS.pkg" class="mac"><svg><use href="#apple"/></svg>下载 macOS 版</a><a href="https://github.com/cbby/toki-desktop/releases/download/b140/Toki-140-Windows-x64.exe" class="win"><svg><use href="#win"/></svg>下载 Windows 版</a></div>
+<a href="#install" class="tip">安装说明与系统要求 <span>↗</span></a>
+</div>
+<div class="scene" id="scene">
+<div class="bar"><b></b><b></b><b></b><strong id="who">相机水獭的桌面</strong><svg viewBox="0 0 22 16"><path d="M2 5q9-8 18 0M5 9q6-6 12 0M9 13q2-2 4 0" stroke="currentColor" stroke-linecap="round" stroke-width="2.6" fill="none"/></svg><time>09:41</time></div>
+<div class="folder" aria-hidden="true"><img src="folder.svg" alt="">灵感</div>
+<div id="say" aria-live="polite">今天我值班！</div>
+<div class="ground"></div><button id="buddy" aria-label="摸摸相机水獭"><img draggable="false" alt="" src="art/otter_wave.webp" width="512" height="512"></button>
+<button class="poke" id="poke"><svg viewBox="0 0 32 38"><path d="M3 3L28 23L17 24L12 34Z" fill="#232823" stroke="#fff" stroke-linecap="round" stroke-width="3" stroke-linejoin="round"/></svg>摸摸头</button>
+<button id="deck" aria-label="下一位角色"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 0 1 14-3l2 2m0-5v5h-5M20 14a8 8 0 0 1-14 3l-2-2m0 5v-5h5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/></svg>换一只</button>
+</div>
+</section>
+<section id="cast" class="wrap lineup"><div><h2>今天谁陪你？</h2><button id="all" aria-expanded="false" aria-controls="roster">全部 28 只 <svg><use href="#arrow"/></svg></button></div>
+<div id="faces" aria-label="选择桌宠"></div>
+</section>
+<div id="roster" class="wrap" hidden></div>
+<section id="play" class="wrap story">
+<div class="intro"><div class="kicker">和朋友玩</div><h2>有些话，<br>让它替你说。</h2>
+<p>和同一局域网里的朋友互加好友，点头像就能寄纸条。或者，趁对方没注意，来一场奶油派大战。</p>
+<div class="actions"><button id="send">寄张纸条</button><button id="throw">扔奶油派</button></div>
+</div>
+<div id="theatre"><div class="desk"><span>我的桌面</span><img alt="端茶熊猫" id="from" loading="lazy" src="art/panda_mail.webp"></div><div class="desk"><span>朋友的桌面</span><img id="to" alt="橘子水豚" loading="lazy" src="art/capy_idle_0.webp"></div>
+<div id="flight"></div><svg viewBox="0 0 130 120" id="cream" hidden><path d="M62 22C48-2 36 2 39 25 15 7 4 35 25 40 5 41-1 59 22 61-3 86 30 92 32 74 47 71 34 110 47 108 62 105 42 79 63 82 86 80 67 112 82 118 99 118 81 72 102 77 126 86 132 65 108 58 137 46 126 27 103 35 117 6 91 4 83 25 88 1 64-1 62 22" fill="#fffcf0" stroke="#ebdac8" stroke-width="2"/><path d="M37 55Q32 32 54 38M75 32Q86 25 94 40" fill="none" stroke="#ffe3bc" stroke-width="4" stroke-linecap="round"/><circle cx="66" cy="26" r="11" fill="#df4b30"/><path d="M67 22Q72 5 82 8" fill="none" stroke="#5e7c40" stroke-width="3"/></svg><span id="line" aria-live="polite">出去走两步？</span><small>互动演示</small>
+</div>
+</section>
+<section id="daily" class="wrap story">
+<div class="intro"><div class="kicker">一个人也好玩</div><h2>平时陪你，<br>忙时搭把手。</h2>
+<p>连点三下脑袋，看看它藏了什么小游戏。忙起来，把常用的东西放在它身边，随手就能够到。</p>
+<ul><li>写张便签，拖到手边慢慢改</li><li>刚下载的文件，点一下找到它</li><li>开个倒计时，或瞄一眼 Codex 剩余额度</li></ul>
+</div>
+<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="still.webp"><img loading="lazy" src="bubbles.webp" alt="Mac 上的 Toki 实际界面，鼠标靠近时便签和下载气泡给快捷按钮让位"></picture><figcaption>Mac 实机界面 · 演示数据</figcaption></figure>
+</section>
+<section class="wrap faq" id="faq"><h2>带回桌面之前</h2>
+<div>
+<details id="install"><summary>我的电脑能用吗？怎么安装？</summary>
+<p>Mac 需要 macOS 13 或更高版本，支持 Apple 芯片与 Intel。下载 .pkg，退出旧版 Toki，按系统安装器提示操作，在「应用程序」打开 TokiWidget。</p>
+<p>Windows 请使用 64 位 x64 电脑。先从托盘退出旧版，运行 .exe 安装程序。工具面板需要 Microsoft Edge WebView2，缺少时可通过安装器末页的微软链接获取。</p>
+<p>体验版的 Mac 安装包未做 Apple 开发者签名与公证，Windows 安装包未做发布者签名，系统可能提示无法验证或阻止安装。请先确认来源并核对 <a href="https://github.com/cbby/toki-desktop/releases/tag/b140">发布页的 SHA-256</a>。有疑问时请停止安装。</p></details>
+<details><summary>我用 Mac，朋友用 Windows，可以一起玩吗？</summary><p>可以。两台电脑装上新版 Toki，连接同一个允许设备互访的局域网，允许本地网络访问，在好友页互加好友。部分公司网络会限制设备间的连接。个人勿扰开启后，仍然可以主动给对方发纸条。</p></details>
+<details><summary>需要一直开着键盘监控吗？</summary><p>不用。基本的桌宠互动不需要开启键盘跟打。需要跟打效果时再在设置里开启，Mac 会请求输入监控权限。键鼠统计默认关闭，只记数量，不保存你输入的文字。</p></details>
+<details><summary>开会时，怎么让它安静下来？</summary><p>在好友页打开月亮图标，朋友只能留下普通纸条。要共享屏幕时，可以用会议勿扰把桌宠收起来。</p></details>
+<details id="changes"><summary>更新日志 <span>v0.9 · 140</span></summary><p><b>2026-12-28 · 140</b><br>第一次见面，戴橙帽的水獭会来值班。老朋友仍然保留原来的角色。<br>Mac 和 Windows 都会自动检查更新，也可以随时手动检查。<br>点更新后才下载。Toki 会核对发布签名和安装包，再交给系统安装。</p><p><b>2026-12-28 · 139</b><br>28 个角色都有了待机小动作，鼠标移近时，通知气泡会往外让一让。<br>打开好友勿扰，仍然可以主动送出纸条和文件。</p><p>从 140 版开始，Toki 会联网检查新版。确认更新后才下载安装包，核验通过后会打开系统安装程序。早期版本请先从本页手动更新一次。</p></details>
+</div></section>
+<section id="get"><div class="wrap"><img src="art/capy_wave.webp" loading="lazy" alt="挥手的橘子水豚"><div><h2>桌上，给我留个位置？</h2><p>Toki v0.9 · 体验版 140　<a href="#changes">更新日志 ↗</a></p></div>
+<div class="downloads"><a href="https://github.com/cbby/toki-desktop/releases/download/b140/Toki-140-macOS.pkg" class="mac"><svg><use href="#apple"/></svg>下载 macOS 版</a><a href="https://github.com/cbby/toki-desktop/releases/download/b140/Toki-140-Windows-x64.exe" class="win"><svg><use href="#win"/></svg>下载 Windows 版</a></div></div></section>
+</main><footer class="wrap"><a class="logo" href="./"><img src="mark.svg" width="30" alt="">Toki</a><span>© 2026 Toki</span><a href="https://github.com/cbby/toki-desktop/releases/tag/b140">发布记录 ↗</a></footer>
+</body></html>
