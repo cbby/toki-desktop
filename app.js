@@ -5,11 +5,19 @@ const list=[["otter","相机水獭"],["panda","端茶熊猫"],["capy","橘子水
 const faces=$('faces'),roster=$('roster'),buddy=$('buddy'),img=buddy.firstElementChild
 let chosen=0,turn=0,reset,blink,latest
 const art=(key,pose)=>'art/'+key+'_'+pose+'.webp'
-function swap(pose){
- const src=art(list[chosen][0],pose)
- latest=src
- const next=new Image()
- next.onload=()=>{if(src===latest)img.src=src}
+function swap(pose,ready){
+ const key=list[chosen][0],src=art(key,pose)
+ const next=latest=new Image()
+ next.fetchPriority='high'
+ next.onload=()=>{
+  if(next!==latest)return
+  img.src=src
+  if(ready)ready()
+ }
+ next.onerror=()=>{
+  if(next!==latest||pose==='idle_0')return
+  swap('idle_0',blinkLater)
+ }
  next.src=src
 }
 $('poke').onclick=()=>buddy.click()
@@ -21,15 +29,16 @@ function blinkLater(){
  clearTimeout(blink)
  if(chosen>3||motion.matches)return
  blink=setTimeout(()=>{
-   swap('idle_2')
-   blink=setTimeout(()=>{swap('idle_0');blinkLater()},150)
+   swap('idle_2',()=>{blink=setTimeout(()=>swap('idle_0',blinkLater),150)})
  },2700+Math.random()*2600)
 }
 function respond(pose,words,hold=1700){
  clearTimeout(blink);clearTimeout(reset)
- swap(pose);$('say').textContent=words
- animation(img,[{transform:'scale(1)'},{transform:'scale(1.06,.93)'},{transform:'translateY(-4%) rotate(-3deg)'},{transform:'scale(1)'}],400)
- reset=setTimeout(()=>{swap('idle_0');blinkLater()},hold)
+ $('say').textContent=words
+ swap(pose,()=>{
+  animation(img,[{transform:'scale(1)'},{transform:'scale(1.06,.93)'},{transform:'translateY(-4%) rotate(-3deg)'},{transform:'scale(1)'}],400)
+  reset=setTimeout(()=>swap('idle_0',blinkLater),hold)
+ })
 }
 function pick(i,initial=false){
  chosen=i;turn=0
@@ -39,6 +48,8 @@ function pick(i,initial=false){
  document.querySelectorAll('.cast').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===i)))
  for(const pose of ['idle_0','happy','wave',...(i<4?['idle_2','nuzzle','type']:[])])new Image().src=art(key,pose)
  if(!initial){
+  const thumb=(roster.children[i]||faces.children[i])?.firstElementChild
+  if(thumb?.naturalWidth)img.src=thumb.src
   respond('wave',name+'来啦！',1350)
   if($('scene').getBoundingClientRect().top<0)$('scene').scrollIntoView({block:'center'})
  }else respond('wave','今天我值班！',2850)
@@ -74,7 +85,9 @@ async function play(mail){
  send.disabled=pie.disabled=true
  line.hidden=true;const cream=$('cream');cream.setAttribute('hidden','')
  const one=back?right:left,two=back?left:right,k=back?'capy':'panda',j=back?'panda':'capy'
- for(const [key,pose] of [[k,mail?'mail':'pounce'],[j,mail?'happy':'shock']]){const a=new Image();a.src=art(key,pose);await a.decode().catch(()=>{})}
+ await Promise.all([[k,mail?'mail':'pounce'],[j,mail?'happy':'shock'],[k,mail?'wave':'happy'],[j,'idle_0']].map(([key,pose])=>{
+  const a=new Image();a.src=art(key,pose);return a.decode().catch(()=>{})
+ }))
  one.src=art(k,mail?'mail':'pounce');two.src=art(j,'idle_0')
  one.style.transform=back?'scaleX(-1)':'none';two.style.transform=''
  flight.textContent=mail?'✉️':'🥧';flight.style.display='block'
