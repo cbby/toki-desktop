@@ -23,7 +23,7 @@
 <div class="eyebrow"><i></i>Toki 桌面宠物<span>·</span>v0.9 体验版</div>
 <h1>偷偷潜入<br>朋友的<em>桌面<svg viewBox="0 0 215 24" preserveAspectRatio="none"><path d="M6 18 Q105 -2 208 12 Q120 9 61 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></em>。</h1>
 <p>一只陪你上班，还会去朋友那儿捣蛋的桌宠。<br class="pc">趁朋友没发现，试试把熊猫抱回来。</p>
-<div class="downloads"><a href="https://github.com/cbby/toki-desktop/releases/download/b144/Toki-144-macOS.pkg" class="mac"><svg><use href="#apple"/></svg>下载 macOS 版</a><a href="https://github.com/cbby/toki-desktop/releases/download/b144/Toki-144-Windows-x64.exe" class="win"><svg><use href="#win"/></svg>下载 Windows 版</a></div>
+<div class="downloads"><a href="https://github.com/cbby/toki-desktop/releases/download/b146/Toki-146-macOS.pkg" class="mac"><svg><use href="#apple"/></svg>下载 macOS 版</a><a href="https://github.com/cbby/toki-desktop/releases/download/b146/Toki-146-Windows-x64.exe" class="win"><svg><use href="#win"/></svg>下载 Windows 版</a></div>
 <a href="#install" class="tip">安装说明与系统要求 <span>↗</span></a>
 </div>
 <div id="sneak" data-phase="ready" role="group" aria-label="偷宠网页试玩">
@@ -89,7 +89,7 @@
 <div id="roster" class="wrap" hidden></div>
 <section id="play" class="wrap story">
 <div class="intro"><div class="kicker">和朋友玩 · 同一局域网</div><h2>有些话，<br>让它替你说。</h2>
-<p>给纸条加一杯「续命咖啡」，朋友的桌宠先接到惊喜，正文留给朋友自己拆。或者，往它脸上喷点墨，等朋友砸个奶油派回来。</p>
+<p>给纸条加一杯「续命咖啡」，把惊喜留到朋友亲手拆开的那一刻。或者，往它脸上喷点墨，等朋友砸个奶油派回来。</p>
 <div class="actions"><button id="send">寄张纸条</button><button id="throw">扔奶油派</button><button id="ink">喷墨</button></div>
 </div>
 <div id="theatre"><div class="desk"><span>我的桌面</span><img alt="端茶熊猫" id="from" loading="lazy" src="art/panda_mail.webp"></div><div class="desk"><span>朋友的桌面</span><img id="to" alt="橘子水豚" loading="lazy" src="art/capy_idle_0.webp"></div>
@@ -106,7 +106,7 @@
 <section class="wrap custom" id="custom">
  <div class="intro"><div class="kicker">自定义角色</div>
  <h2>让你家的那只，<br>也来上班。</h2>
- <p>在换装里复制角色提示词，交给能生成图片和文件的 AI。先一起定下外形和性格，确认样稿，再生成整套动作。最后，把角色包导入 Toki。</p>
+ <p>在换装里复制提示词和风格参考图，交给能生成图片和文件的 AI。先一起定下外形和性格，确认样稿，再生成整套动作。最后，把角色包导入 Toki。</p>
  <a href="#pack">了解角色包 <svg><use href="#arrow"/></svg></a></div>
  <div class="poses" aria-label="相机水獭的三张动作示例">
   <div><img src="art/otter_wave.webp" alt="挥手" loading="lazy">打个招呼</div>
@@ -119,23 +119,29 @@
 <details id="install"><summary>我的电脑能用吗？怎么安装？</summary>
 <p>Mac 需要 macOS 13 或更高版本，支持 Apple 芯片与 Intel。下载 .pkg，退出旧版 Toki，按系统安装器提示操作，在「应用程序」打开 TokiWidget。</p>
 <p>Windows 请使用 64 位 x64 电脑。先从托盘退出旧版，运行 .exe 安装程序。工具面板需要 Microsoft Edge WebView2，缺少时可通过安装器末页的微软链接获取。</p>
-<p>体验版的 Mac 安装包未做 Apple 开发者签名与公证，Windows 安装包未做发布者签名，系统可能提示无法验证或阻止安装。请先确认来源并核对 <a href="https://github.com/cbby/toki-desktop/releases/tag/b144">发布页的 SHA-256</a>。有疑问时请停止安装。</p></details>
+<p>体验版的 Mac 安装包未做 Apple 开发者签名与公证，Windows 安装包未做发布者签名，系统可能提示无法验证或阻止安装。请先确认来源并核对 <a href="https://github.com/cbby/toki-desktop/releases/tag/b146">发布页的 SHA-256</a>。有疑问时请停止安装。</p></details>
 <details><summary>我用 Mac，朋友用 Windows，可以一起玩吗？</summary><p>可以。两台电脑装上新版 Toki，连接同一个允许设备互访的局域网，允许本地网络访问，在好友页互加好友。部分公司网络会限制设备间的连接。个人勿扰开启后，仍然可以主动给对方发纸条。</p></details>
+<details><summary>为什么朋友发了申请，我没看到？</summary>
+<p>两人都打开「好友」，确认联机已开启，电脑也都醒着。在「添加好友」里点对方旁边的「加好友」。附近申请无需输入配对码，确认对象后同意即可。勾选「记住此设备」后，下次打开 Toki 会尝试自动重连。</p>
+<p>收到时，桌宠旁会出现「好友申请」。正在写纸条或开着好友勿扰时，可以自己打开好友页，点标题栏里的「申请」。申请约两分钟未处理会失效，可以让朋友重发。明确拒绝后，等一分钟再申请。</p>
+<p>如果电脑连着同一个 Wi-Fi 仍互相看不到，请检查本地网络权限。办公网络或访客网络可能限制设备互访。</p></details>
 <details><summary>偷宠是怎么玩的？</summary>
 <p>网页里用按住和松开来模拟潜行。装好 Toki、互加好友后，点好友头像旁的「偷宠」，试着潜入对方的桌面。不动时隐身，移动时露出轮廓，朋友用鼠标扫到你就会现形。得手后还要带着桌宠逃回来。</p>
 <p>抱回来的桌宠能单独拖动。拎起来晃两下，看看朋友会怎么反击。想结束时，移到它身上点「放回」，朋友也能主动结束。双方都更新到 144 后，连续 10 分钟没互动，它就自己回家。</p></details>
 <details id="pack"><summary>一张照片能直接导入吗？</summary>
-<p>照片可以做参考。桌宠需要一套动作和角色设定，才能在不同场景里动起来。从换装里复制提示词交给 AI，先告诉它你想要的模样，确认草图后再让它生成完整的 .toki 角色包。导入前 Toki 会校验文件。不同 AI 支持的图片和文件格式可能有差异。</p>
+<p>照片可以做参考。桌宠需要一套动作和角色设定，才能在不同场景里动起来。从换装里复制提示词交给 AI，先告诉它你想要的模样，确认草图后再让它生成完整的 .toki 角色包。导入时 Toki 会检查文件、提示可能的裁切和待机跳位。换上后，支持自制角色的好友也可能看到它。不同 AI 支持的图片和文件格式可能有差异。</p>
 <p>如果用了朋友的照片，记得先征得同意。给外部 AI 提供素材前，请先确认你愿意把这些内容交给它。</p></details>
 <details id="delivery"><summary>咖啡和鲸鱼送到后，朋友会看见什么？</summary>
-<p>两个人都更新到 141 或更新版本后，从好友头像旁的快捷栏就能寄鲸鱼。给同一位朋友主动寄鲸鱼，两次之间要等 30 秒。朋友忙着玩游戏或桌面上已经有动画时，会在桌宠身边看到小鲸鱼。写纸条选的「鲸浪」是另一种特效。</p>
-<p>选了「续命咖啡」等特效的纸条一到，朋友就能看到动画。正文和图片要自己拆开看，普通纸条和拼图不会自动演出。对方开了好友勿扰，就给他留张普通纸条吧。</p>
+<p>从好友页的「整蛊」里寄鲸鱼，朋友的桌面上会直接游过一条大鲸鱼。对方在打字或桌面上已有其他动效时，它可能缩到桌宠身边。写纸条时选的「鲸浪」或「咖啡」则留到拆信时出现。</p>
+<p>两人都用 146 或更新版本时，「已送达」表示对方的 Toki 收到了互动。本人是否看见，要看他有没有回你。4 秒内没有回执会提示「暂未确认送达」，旧版只显示「已发出」。</p>
+<p>给同一位好友主动寄鲸鱼，两次之间等 14 秒。大鲸鱼可以在 24 秒内回寄，小鲸鱼会多等一会儿，最长 45 秒。短时间内连续出手也会有间隔。</p>
+<p>收信人用 145 或更新版本时，快信在第一次拆开时才播放特效。重读信件不会重播。144 及更早版本可能在收到时就播放。对方开了好友勿扰，就给他留张普通纸条吧。</p>
 <p>在好友资料里可以查看对方的版本。旧版没有提供版本信息，更新后重新连接就能看到。</p></details>
 <details><summary>需要一直开着键盘监控吗？</summary><p>不用。基本的桌宠互动不需要开启键盘跟打。需要跟打效果时再在设置里开启，Mac 会请求输入监控权限。键鼠统计默认关闭，只记数量，不保存你输入的文字。</p></details>
 <details><summary>开会时，怎么让它安静下来？</summary><p>在好友页打开月亮图标，朋友只能留下普通纸条。要共享屏幕时，可以用会议勿扰把桌宠收起来。</p></details>
-<details id="changes"><summary>更新日志 <span>v0.9 · 144</span></summary><p><b>2026-12-28 · 144</b><br>抱回来的宠物可以单独拖动。点一下揍它，拎起来晃一晃，移上去放回。双方都升到 144 后，连续 10 分钟没有互动就会自己回家。<br>鼠标经过桌宠时，通知留在原位。稍停一下再展开快捷菜单。好友头像旁点「更多」翻页，右键可以换掉首屏动作。<br>纸条选完特效后还要写字、加图或涂鸦。便签顶部更简洁，完成按钮移到底部。自定义角色的制作提示词会先询问你的喜好。<br>右键桌宠就能检查更新，开启自动检查后约每 8 小时查一次。键鼠统计保留敲键和点击，移除滚轮里程。</p><p><b>2026-12-28 · 143</b><br>拆开纸条就能点开网页、给邮箱地址写信。提取码、取件码和会议号点一下就能复制。<br>双方升级到 143 后，可以寄更长的网页链接。好友还没升级时，草稿会保留。<br>天气气泡会跟着所选城市更新。切换地区时不再显示上一座城市的温度。<br>点鼠标、键盘或滚轮气泡，直接查看对应统计。作息气泡显示午休剩余时间，关闭午休就跳过这一段。</p><p><b>2026-12-28 · 141</b><br>双方升级后，续命咖啡等 12 种纸条特效送到就播。正文留给朋友自己拆。<br>好友快捷栏可以直接喷墨、寄鲸鱼。墨迹会跟着桌宠走，桌面忙时鲸鱼会变小。<br>好友资料里可以查看对方的版本，方便确认两边是否都已更新。<br>展开快捷菜单时，便签和下载气泡暂时收起。应用图标换成了戴橙帽的水獭。</p><p><b>2026-12-28 · 140</b><br>第一次见面，戴橙帽的水獭会来值班。老朋友仍然保留原来的角色。<br>Mac 和 Windows 都会自动检查更新，也可以随时手动检查。<br>点更新后才下载。Toki 会核对发布签名和安装包，再交给系统安装。</p><p><b>2026-12-28 · 139</b><br>28 个角色都有了待机小动作，鼠标移近时，通知气泡会往外让一让。<br>打开好友勿扰，仍然可以主动送出纸条和文件。</p><p>从 140 版开始，Toki 会联网检查新版。确认更新后才下载安装包，核验通过后会打开系统安装程序。早期版本请先从本页手动更新一次。</p></details>
+<details id="changes"><summary>更新日志 <span>v0.9 · 146</span></summary><p><b>2026-12-30 · 146</b><br>收到好友申请时，桌宠旁会留下一个小提示。正在写纸条也能从标题栏查看申请，返回后接着写。修复重启、切换网络或删掉好友再加时偶尔收不到申请的问题。<br>删掉好友再加，Windows 不再把已同意的好友显示成离线。原好友重连可以接着写，重新申请会用全新的草稿，旧信不会补发给新关系。<br>对方开着好友勿扰时，已记住的好友可在 24 小时内恢复投递。仅本次连接的朋友断线后不再补寄。升级前无法确认收件人的暂存信不会自动寄出。<br>寄鲸鱼、发冲击波、砸奶油派、喷墨和召唤飞碟都有送达反馈。双方更新到 146 后可以区分已发出、已送达和暂未确认。传文件或同步角色时，这些互动也能更快送出。<br>给同一位朋友主动寄鲸鱼的间隔从 30 秒缩短到 14 秒。忙时的小鲸鱼可以在 45 秒内回寄，回寄不用等主动发送的冷却。<br>好友头像、串门、偷宠和鲸鱼能显示自制角色。配对后，联机时会向兼容的好友同步当前角色名和最多 10 张动作图。两边更新后，换回内置角色也会同步。<br>Windows 串门时可以直接弹回纸飞机。修复第一次点击没反应、涂鸦按钮看不清、炸弹倒计时跳秒和访客贴纸难撕的问题。<br>Windows 双人颠球可以在桌面上接力。朋友发起的邀请先由你决定接不接，接球时仍然可以点击后面的窗口。<br>Windows 版现在能完整显示信里的竖图，点击图片即可存到下载文件夹。两端保存图片都避免覆盖重名文件。<br>Windows 减少连续点开工具时的重复加载，窗口打开慢时桌宠会提示。修复了部分便签窗口卡住或意外关闭后丢失末次输入的问题。可从托盘右键菜单的「运行情况」查看本次启动以来的窗口耗时和互动反馈。</p><p><b>2026-12-29 · 145</b><br>快信首次拆开才播放特效。回信时点星光就能选特效，写好的字留在原处。<br>串门回来，桌宠会悄悄告诉你它刚才经历了什么。<br>桌边的小芽、花和台灯随时间变化。小憩时姿势更自然，连续打字会弹出键帽和彩屑。<br>便签取消完成按钮，保留最近两张便签和独立的待办入口。<br>创作自制角色时，可以把风格参考图和新提示词一起交给 AI。导入时会提示主体太小、贴边和待机跳位。</p><p><b>2026-12-28 · 144</b><br>抱回来的宠物可以单独拖动。点一下揍它，拎起来晃一晃，移上去放回。双方都升到 144 后，连续 10 分钟没有互动就会自己回家。<br>鼠标经过桌宠时，通知留在原位。稍停一下再展开快捷菜单。好友头像旁点「更多」翻页，右键可以换掉首屏动作。<br>纸条选完特效后还要写字、加图或涂鸦。便签顶部更简洁，完成按钮移到底部。自定义角色的制作提示词会先询问你的喜好。<br>右键桌宠就能检查更新，开启自动检查后约每 8 小时查一次。键鼠统计保留敲键和点击，移除滚轮里程。</p><p><b>2026-12-28 · 143</b><br>拆开纸条就能点开网页、给邮箱地址写信。提取码、取件码和会议号点一下就能复制。<br>双方升级到 143 后，可以寄更长的网页链接。好友还没升级时，草稿会保留。<br>天气气泡会跟着所选城市更新。切换地区时不再显示上一座城市的温度。<br>点鼠标、键盘或滚轮气泡，直接查看对应统计。作息气泡显示午休剩余时间，关闭午休就跳过这一段。</p><p><b>2026-12-28 · 141</b><br>双方升级后，续命咖啡等 12 种纸条特效送到就播。正文留给朋友自己拆。<br>好友快捷栏可以直接喷墨、寄鲸鱼。墨迹会跟着桌宠走，桌面忙时鲸鱼会变小。<br>好友资料里可以查看对方的版本，方便确认两边是否都已更新。<br>展开快捷菜单时，便签和下载气泡暂时收起。应用图标换成了戴橙帽的水獭。</p><p><b>2026-12-28 · 140</b><br>第一次见面，戴橙帽的水獭会来值班。老朋友仍然保留原来的角色。<br>Mac 和 Windows 都会自动检查更新，也可以随时手动检查。<br>点更新后才下载。Toki 会核对发布签名和安装包，再交给系统安装。</p><p><b>2026-12-28 · 139</b><br>28 个角色都有了待机小动作，鼠标移近时，通知气泡会往外让一让。<br>打开好友勿扰，仍然可以主动送出纸条和文件。</p><p>从 140 版开始，Toki 会联网检查新版。确认更新后才下载安装包，核验通过后会打开系统安装程序。早期版本请先从本页手动更新一次。</p></details>
 </div></section>
-<section id="get"><div class="wrap"><img src="art/capy_wave.webp" loading="lazy" alt="挥手的橘子水豚"><div><h2>桌上，给我留个位置？</h2><p>Toki v0.9 · 体验版 144　<a href="#changes">更新日志 ↗</a></p></div>
-<div class="downloads"><a href="https://github.com/cbby/toki-desktop/releases/download/b144/Toki-144-macOS.pkg" class="mac"><svg><use href="#apple"/></svg>下载 macOS 版</a><a href="https://github.com/cbby/toki-desktop/releases/download/b144/Toki-144-Windows-x64.exe" class="win"><svg><use href="#win"/></svg>下载 Windows 版</a></div></div></section>
-</main><footer class="wrap"><a class="logo" href="./"><img src="mark.svg" width="30" alt="">Toki</a><span>© 2026 Toki</span><a href="https://github.com/cbby/toki-desktop/releases/tag/b144">发布记录 ↗</a></footer>
+<section id="get"><div class="wrap"><img src="art/capy_wave.webp" loading="lazy" alt="挥手的橘子水豚"><div><h2>桌上，给我留个位置？</h2><p>Toki v0.9 · 体验版 146　<a href="#changes">更新日志 ↗</a></p></div>
+<div class="downloads"><a href="https://github.com/cbby/toki-desktop/releases/download/b146/Toki-146-macOS.pkg" class="mac"><svg><use href="#apple"/></svg>下载 macOS 版</a><a href="https://github.com/cbby/toki-desktop/releases/download/b146/Toki-146-Windows-x64.exe" class="win"><svg><use href="#win"/></svg>下载 Windows 版</a></div></div></section>
+</main><footer class="wrap"><a class="logo" href="./"><img src="mark.svg" width="30" alt="">Toki</a><span>© 2026 Toki</span><a href="https://github.com/cbby/toki-desktop/releases/tag/b146">发布记录 ↗</a></footer>
 </body></html>
